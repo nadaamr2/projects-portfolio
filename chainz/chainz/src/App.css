@@ -1,0 +1,37 @@
+body{
+    margin:0;
+    background-color: #252525;
+}
+@font-face {
+  font-family: 'Montserrat-Regular';
+  src: url("./fonts/Montserrat-Regular.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Montserrat-Bold';
+  src: url("./fonts/Montserrat-Bold.ttf") format('truetype');
+}
+
+.App {
+    display: flex;
+    flex-direction: column;
+  }
+
+.titleContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .smallWord{
+    font-size: 14px;
+    color: #252525;
+    font-family: 'Montserrat-Regular';
+  }
+  .bigWord{
+    position: relative; 
+    font-size:40px;
+    /* font-weight: 400; */
+    top: -22px;
+    color: #f7463c;
+    font-family: 'Montserrat-Bold';
+  }

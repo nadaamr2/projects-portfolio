@@ -1,0 +1,91 @@
+.about{
+    background-color: white;
+
+    padding: 7%;
+}
+.title{
+    color: white;
+    font-family: 'Montserrat-Bold';
+}
+.teamImg{
+    width: 220px;
+    height: 220px;
+    border-radius: 5px;
+}
+.team{
+    display: flex;
+    justify-content: space-between;
+}
+.memberDescription{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+.teamContainer{
+    padding-bottom: 8%;
+}
+.memberName{
+   margin-top: 1em;
+   color: #f7463c;
+   font-weight: 500;
+   font-size: 18px;
+   font-family: 'Montserrat-Bold';
+}
+.memberTitle{
+    position: relative;
+    top: -10px;
+    font-weight: 400;
+    font-size: 16px;
+    color: #252525;
+    font-family: 'Montserrat-Regular';
+}
+.missionContainer{
+   margin-top: 5em;
+   margin-bottom: 5em;
+}
+.missionTitle{
+    text-align: center;
+    color: #cf3d35;
+ 
+     font-size: 24px;
+     font-family: 'Montserrat-Bold';
+}
+.missionDescription{
+     text-align: justify;
+     font-size: 16px;
+     font-family: 'Montserrat-Regular';
+}
+.visionContainer{
+    
+    margin-bottom: 5em;
+}
+.visionTitle{
+  text-align: center;
+  color: #cf3d35;
+  font-family: 'Montserrat-Bold';
+  font-size: 24px;
+}
+.listTitle{
+    font-family: 'Montserrat-Bold';
+}
+.visionList{
+    list-style: none;
+    padding: 0;
+    font-family: 'Montserrat-Regular';
+}
+.listIcon {
+    color: #f7463c;
+    margin-right: 10px;
+   
+    flex-shrink: 0;
+  }
+
+
+    @media(max-width: 768px){
+        .team{
+            display: flex;
+            flex-direction: column;
+        }
+}

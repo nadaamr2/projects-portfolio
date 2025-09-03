@@ -1,0 +1,943 @@
+@charset "UTF-8";
+/* ------------------------------------------------------------------------ */
+/*                  Fonts initialization                                    */
+/* ------------------------------------------------------------------------ */
+
+@font-face {
+  font-family: 'Mulish';
+  src: url('assets/fonts/Mulish-VariableFont_wght.ttf') format('ttf');
+}
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+.mulish-test {
+  font-family: "Mulish", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:auto;
+  font-style: normal;
+}
+
+@keyframes slideToSide {
+  from{
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+@keyframes fadeOut {
+  from{
+    opacity: 1;
+    transform: translateY(0px);
+  }
+  to{
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+}
+/* ------------------------------------------------------------------------ */
+/*                   Code for scrolling navigation                          */
+/* ------------------------------------------------------------------------ */
+body, html {
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    padding: 0;
+ 
+  }
+
+  .container::-webkit-scrollbar {
+   display: none;
+   }
+  .container-fluid {
+    height: 100%;
+    max-width: 100%;
+    overflow-y:scroll;
+    scroll-snap-type:y mandatory;
+    padding-left: 0;
+    padding-right: 0;
+
+  }
+
+  .section {
+    min-height: 100%;
+    width: 100%;
+    scroll-snap-align: start; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .section.visible {
+     opacity: 1;
+    /* transform: translateY(0);  */
+  }
+/* ------------------------------------------------------------------------ */
+/*                             Styling for common classes                   */
+/* ------------------------------------------------------------------------ */
+.btn-primary{
+ background-color: #003296;
+ padding: 12px;
+ gap: 10px;
+ font-family: 'Mulish';
+ font-weight: 700;
+ font-size: 16px;
+ line-height: 18.6px;
+ text-align: center;
+ border: none;
+ border-radius: 20px;
+ color: #FFFFFF;
+}
+.btn-primary:hover {
+  background-color: #003296;
+}
+.btn-secondary{
+  background-color: #E9E9E9;
+  padding: 12px;
+  gap: 10px;
+  font-family: 'Mulish';
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 18.6px;
+  text-align: center;
+  border: none;
+  border-radius: 20px;
+  color: #000000;
+}
+.btn-secondary:hover {
+  background-color: #E9E9E9;
+  color: #000000;
+}
+h1{
+   font-family: 'Mulish';
+   font-weight: 800;
+   font-size: 52px;
+   line-height: 48px;
+}
+p{
+ font-family: 'Mulish';
+ font-size: 22px;
+ font-weight: 400;
+ text-align: center;
+ line-height: 32px;
+ 
+}
+/* ------------------------------------------------------------------------ */
+/*                             Styling for Navbar                           */
+/* ------------------------------------------------------------------------ */
+nav {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 75px;
+  background: white;
+  z-index: 1000;
+}
+
+nav .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  max-width: 90%;
+  background: transparent;
+  margin: auto;
+}
+
+nav .left-part,
+nav .right-part {
+  display: flex;
+  align-items: center;
+}
+
+nav .left-part .logo {
+  display: flex;
+  align-items: center;
+}
+
+nav .left-part .left-menu {
+  display: flex;
+  align-items: center;
+  margin-left: 20px;
+}
+
+nav .right-part .right-menu {
+  display: flex;
+  align-items: center;
+  margin-right: 20px; 
+}
+
+.left-menu li,
+.right-menu li {
+  list-style: none;
+  margin: 0 10px;
+  margin-top: 10px;
+}
+
+.left-menu li a,
+.right-menu li a {
+  color: black;
+  font-family: 'Mulish';
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 19.53px;
+  letter-spacing: 1%;
+  text-decoration: none;
+}
+
+nav .right-part .navbar-btn {
+  display: flex;
+  align-items: center;
+  margin-left: 20px;
+}
+
+.login-btn,
+.signin-btn {
+  margin-left: 10px; 
+}
+
+/* ------------------------------------------------------------------------ */
+/*                             Styling for Hero Section (NEW)               */
+/* ------------------------------------------------------------------------ */
+
+.fp-section.fp-table, .fp-slide.fp-table {
+  display: table;
+  table-layout: fixed;
+  width: 100%;
+}
+.fp-section {
+  position: relative;
+  box-sizing: border-box;
+}
+.fp-tableCell {
+  display: table-cell;
+  vertical-align: middle;
+  width: 100%;
+  height: 100%;
+}
+.main {
+  height: 100vh; 
+} 
+.text-container {
+  text-align: center;
+}
+.main-title {
+ font-family: 'Mulish';
+  margin: 2px;
+  font-size: 60px;
+  font-weight: 700;
+  padding-top: 150px;
+}
+.pictures-text p {
+
+   color:#000000;
+   width: 50%;
+  position: absolute;
+  text-align: center;
+  
+  left: 27%;
+  margin-top: 60px;
+  opacity: 0;
+  z-index: 2; 
+  transition: opacity 0.5s;
+} 
+.pictures-text p.active {
+  opacity: 1;
+}
+
+.images-carousel1, .images-carousel2, .images-carousel3, .images-carousel4 {
+  display: none; 
+  display: flex;
+  flex-wrap: nowrap; 
+  /* transition: transform 0.5s ease-in-out; */
+}
+
+.images-carousel1.active, .images-carousel2.active, .images-carousel3.active, .images-carousel4.active {
+  display: flex;
+}
+
+.images-carousel1 img, .images-carousel2 img, .images-carousel3 img, .images-carousel4 img {
+  height: 220px; 
+  width: 100px; 
+} 
+
+.xEW {
+  flex: 0 0 auto;
+  margin: 0 5px; 
+}
+
+.images-container {
+  height: 70vh; 
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+  margin-top: -160px;
+}
+.images-carousel {
+  display: none;
+  display: flex; 
+  justify-content: center;
+
+  
+}
+.images-carousel img {
+ 
+height: 350px;
+width: 236px;
+  object-fit: cover;
+  display: block;
+}
+
+.ideas-scroller {
+  z-index: 1;
+  text-align: center;
+  position: relative;
+  top: 15%; /* Adjust the value to push it down as needed */
+}
+.ideas-scroller ul {
+  display: inline-flex;
+  padding: 10px;
+  margin: 20px 0;
+}
+.ideas-scroller li {
+  list-style-type: none;
+  margin: 0 5px;
+}
+.ideas-scroller div {
+  width: 10px;
+  height: 10px;
+  background: rgb(225, 225, 225);
+  border-radius: 50%;
+  cursor: pointer;
+  top: 30%;
+}
+.ideas-scroller .active {
+  background: #003296;
+}
+.pictures-text {
+  position: relative;
+  top: -20%; /* Keep this line */
+  z-index: 2; /* Ensure this is higher than the ideas-scroller */
+}
+.xEW{
+  position: relative;
+}
+.fadeIn-animation{
+  opacity: 0;
+  animation: slideToSide 8s infinite;
+  animation-direction: alternate;
+}
+.fadeIn-animation1{
+
+  animation-delay: 0s;
+}
+.fadeIn-animation2{
+
+  animation-delay: 0.5s;
+}
+.fadeIn-animation3{
+
+  animation-delay: 1s;
+}
+.fadeIn-animation4{
+
+  animation-delay: 1.5s;
+}
+.fadeIn-animation5{
+  animation-delay: 2s;
+}
+.fadeIn-animation6{
+  animation-delay: 2.5s;
+}
+.fadeIn-animation7{
+  animation-delay: 3s;
+}
+.fadeOut-animation{
+  animation: fadeOut 8s infinite;
+}
+
+.how-it-works-text p{
+  font-family: "Mulish";
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 25.2px;
+  color: white;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.page-scroll-down{
+  display: flex;
+  align-items: center;
+}
+.page-scroll-down svg{
+ animation-name: bouncing-arrow; 
+ animation-duration: 2s; 
+ animation-iteration-count: infinite; 
+ position: relative;
+ margin-top: 8%;
+ left: 48%;
+}
+.homep-footer{
+  position: relative;
+   margin-top: -164px;
+}
+@keyframes bouncing-arrow {
+  0%, 100% {
+      transform: translateY(0);
+  }
+  50% {
+      transform: translateY(-10px);
+  }
+}
+/* ------------------------------------------------------------------------ */
+/*                             Styling for Hero Section                     */
+/* ------------------------------------------------------------------------ */
+.hero{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.black-header{
+
+   font-family: 'Mulish';
+   font-weight: 100;
+   font-size: 20px;
+   line-height: 44px;
+   color:#000000;
+   text-align: center;
+   margin-top: -10px;
+   width: 70%;
+}
+.blue-header h1{
+  padding-top: 130px;
+  text-align: center;
+  color:#003296;
+  
+}
+
+.hero-btns1 {
+  position: relative;
+  left: 36rem;
+  top: 7rem;
+}
+
+/* ------------------------------------------------------------------------ */
+/*                             Styling for intro Section                     */
+/* ------------------------------------------------------------------------ */
+.intro{
+  background-color: #003296;
+  display: flex;
+  align-items: center;
+}
+.intro-header h1{
+  text-align: center;
+  color: white;
+}
+.intro-subheader p{
+  color: white;
+  padding-right: 20px;
+}
+.intro-part1{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+   padding-top: 5rem;
+   padding-right: 3rem;
+}
+
+.intro-images {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 70%; 
+}
+
+.big-image {
+  position: relative;
+  z-index: 2;
+  max-width: 50%;
+  max-height: 50%;
+  left: 5%;
+}
+
+.left-image, .right-image {
+  position: absolute;
+  z-index: 1;
+  width: auto;
+  height: auto;
+  max-width: 80%;
+  max-height: 80%;
+}
+
+.left-image {
+  right: 55%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.right-image {
+  right: 5%;
+  top: 110%;
+  transform: translateY(-50%);
+}
+/* ------------------------------------------------------------------------ */
+/*                             Styling for opportunities Section            */
+/* ------------------------------------------------------------------------ */
+
+#section3{
+ max-height: 40vh;
+}
+.opportunities.section {
+  padding: 0; 
+  margin: 0;  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100%;
+  top: -10%;
+}
+
+.opportunities{
+  background-color: #FFD061;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.opport-part1{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 15%;
+
+}
+.opport-header h1{
+  text-align: center;
+  color: #E00D02;
+  align-items: center;
+}
+.opport-subheader p{
+  color: #E00D02;
+  padding-top: 10px;
+  max-width: 90%;
+  padding-left: 10%;
+}
+.opport-btns{
+  display: flex;
+  align-items: center;
+}
+
+.opport-img-cont img {
+  width: 800px;
+  height: auto;
+}
+/* ------------------------------------------------------------------------ */
+/*                             Styling for funding Section                  */
+/* ------------------------------------------------------------------------ */
+.money-img{
+  object-fit: cover;
+  margin-left: -12px;
+  width: 100vw;
+  max-width: 100%;
+  height: 100vh;
+}
+.carousel-inner{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.carousel-background{
+  color:#e4a3b5;
+}
+.funding-btn {
+  margin-left: -20px;
+}
+.funding-content{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  left: -52%;
+  padding-top:25%;
+}
+.funding-content h2{
+  font-family: 'Mulish';
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 60px;
+  text-align: center;
+  color: #E00D02;
+  max-width: 80%;
+}
+.funding-content p{
+  color: #E00D02;
+  max-width: 80%;
+}
+
+.carousel-scroller1 {
+  z-index: 1;
+  text-align: center;
+  margin-top: 120px; 
+}
+.carousel-scroller1 ul {
+  display: inline-flex;
+  padding: 10px;
+  margin: 20px 0;
+}
+.carousel-scroller1 li {
+  list-style-type: none;
+  margin: 0 5px;
+}
+.carousel-scroller1 div {
+  width: 336px; 
+  height: 12px;
+  background:  rgba(203, 69, 29, 0.5);
+  border-radius: 10px;
+  cursor: pointer;
+  top: -10%;
+}
+.carousel-scroller1 .active {
+  background: #E00D02
+}
+.label{
+  margin-bottom: 10px;
+  font-family: 'Mulish';
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 1%;
+  text-align: center;
+  color: #E00D02;
+}
+
+/* ------------------------------------------------------------------------ */
+/*                             Styling for news Section                     */
+/* ------------------------------------------------------------------------ */
+.news-background {
+  background-color: #003296; 
+  width: 50vw;
+  height: 820px;
+  overflow: hidden;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-left: -12px;
+}
+
+.news-title h1 {
+  color: white;
+  padding-top: 80%;
+}
+
+.news-subtitle p {
+  padding-top: 10px;
+  color: white;
+  width: 65%; 
+  margin-left: 120px;
+  padding-bottom: 10px;
+}
+
+
+.carousel-item img {
+  position: relative;
+  width: 100%;
+  height: auto;
+  z-index: 1;
+}
+
+.content p {
+  position: relative;
+  z-index: 2;
+}
+
+.carousel-scroller2 {
+  z-index: 1;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.carousel-scroller2 ul {
+  display: inline-flex;
+  padding: 10px;
+  margin: 20px 0;
+}
+
+.carousel-scroller2 li {
+  list-style-type: none;
+  margin: 0 5px;
+}
+
+.carousel-scroller2 div {
+  width: 93px; 
+  height: 12px;
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+}
+
+.carousel-scroller2 .active {
+  background: white;
+}
+.slideshowContainer {
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.news-text p {
+  font-weight: 700;
+  font-size: 40px;
+  display: none;
+  color: white;
+  position: absolute;
+  bottom: 40px;
+  text-align: center;
+  z-index: 2;
+  width: 70%;
+  line-height: 42px;
+  padding-left: 15%;
+
+}
+
+.news-text p.active {
+  display: block;
+}
+
+.carousel-scroller2 {
+  position: absolute;
+  bottom: 150px;
+  width: 100%;
+  text-align: center;
+  z-index: 2;
+  left: -10%;
+}
+
+.carousel-scroller2 ul {
+  display: inline-flex;
+  padding: 10px;
+  margin: 0;
+  list-style-type: none;
+}
+
+.carousel-scroller2 li {
+  margin: 0 5px;
+}
+
+.carousel-scroller2 div {
+  width: 93px;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.carousel-scroller2 .active {
+  background: white;
+}
+.slideshowContainer{
+  width: 960px;
+  height: 820px;
+  margin-left: -12px; 
+  overflow: hidden;
+}
+/* ------------------------------------------------------------------------ */
+/*                             Styling for alumni Section                     */
+/* ------------------------------------------------------------------------ */
+.alumni{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.alumni-title h2{
+  text-align: left;
+  font-weight: 800;
+  font-family: 'Mulish';
+  font-size: 72px;
+  padding-top: 80px;
+  line-height: 55px;
+  padding-left: 55px;
+  padding-bottom: 10px;;
+}
+.btn.explore-alum {
+  margin-left: 55px;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  padding: 40px;
+}
+
+
+.person-image {
+  width: 100px; 
+  height: 100px;
+  margin-right: 15px;
+}
+
+.person-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.person-name {
+
+  font-family: 'Mulish';
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 20px;
+  color: black;
+}
+
+.person-description {
+  
+  font-family: 'Mulish';
+  font-weight: 400;
+  font-size: 21px;
+  line-height: 32px;
+  color: #3F3F3F
+
+}
+
+
+/* ------------------------------------------------------------------------ */
+/*                             Styling for contact Section                  */
+/* ------------------------------------------------------------------------ */
+.contact-container{
+  position: relative;
+}
+.back-ground img{
+   position: absolute;
+   z-index: 1;
+   /* width: 1920px;
+   height: 878.86px; */
+}
+
+.card-title h1{
+  color: #000000;
+  text-align: left;
+  padding-top: 10px;
+}
+.card-subtitle{
+  font-family: 'Mulish';
+  font-weight: 400;
+  font-size: 21px;
+  line-height: 34px;
+  color: #3F3F3F;
+  text-align: left;
+  padding-top: 7px;
+}
+.newsletter-title h2{
+  color: #000000;
+  font-family: 'Mulish';
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 40.16px;
+  text-align: left;
+  padding-top: 10px;
+}
+.newsletter-subtitle p{
+  color:#000000CC;
+  font-family: 'Mulish';
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+  text-align: left;
+}
+.contact-slogan{
+  position: absolute;
+  top: 30%;
+  left: 15%;
+}
+.contact-slogan h1{
+  font-weight: 800;
+  font-family: 'Mulish';
+  font-size: 63px;
+  line-height: 85px;
+  text-align: center;
+  color: white;
+  width: 55%;
+}
+.subscribe-btn-cont{
+  padding-top: 10px;
+}
+
+.card-container {
+    background-color: white;
+    border-radius: 35px; 
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 600px; 
+    height: 700px;
+   
+    position: absolute;
+   overflow: hidden;
+    z-index: 2;
+   top: 5%;
+   left:50%;
+ 
+
+}
+.contact-us{
+  margin-top: 20px;
+}
+
+.contact-item {
+  display: flex;
+}
+
+.contact-icon {
+  width: 40px;
+  height: 40px;
+  margin-right: 15px;
+}
+
+.contact-info h4 {
+font-family: 'Mulish';
+font-weight: 600;
+font-size: 14px;
+color: #000000;
+line-height: 17.57px;
+}
+
+.contact-info p {
+  font-family: 'Mulish';
+  font-weight: 500;
+  font-size: 16px;
+  color:#3F3F3F;
+  line-height: 20.08px;
+}
+
+.grey-rectangle{
+  width: 850px;
+  height: 70px;
+  overflow: hidden;
+
+  background-color: #E9E9E9 ;
+  border-radius: 20px;
+  position: absolute;
+  top: 92%;
+  left: -20%;
+ }
+.grey-rectangle p{
+  text-align: center;
+  font-family: 'Mulish';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 20.08px;
+  color: black;
+  padding-top: 15px;
+
+}
+.ask-us-btn{
+  margin-left: 50px;
+} 

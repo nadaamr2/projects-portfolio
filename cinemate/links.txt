@@ -1,0 +1,28 @@
+API KEY:
+9c17b2bc400257bfaef5447a41c466b9
+
+Search:
+https://api.themoviedb.org/3/search/movie?query=avatar&include_adult=false&language=en-US&page=1
+
+
+
+API Key: 9c17b2bc400257bfaef5447a41c466b9
+Base URL: https://api.themoviedb.org/3
+
+Individual:
+https://api.themoviedb.org/3/movie/{movie_id}?api_key=9c17b2bc400257bfaef5447a41c466b9
+
+Now Playing:
+https://api.themoviedb.org/3/movie/now_playing?api_key=9c17b2bc400257bfaef5447a41c466b9
+
+Popular:
+https://api.themoviedb.org/3/movie/popular?api_key=9c17b2bc400257bfaef5447a41c466b9
+
+Top Rated:
+https://api.themoviedb.org/3/movie/top_rated?api_key=9c17b2bc400257bfaef5447a41c466b9
+
+Upcoming: 
+https://api.themoviedb.org/3/movie/upcoming?api_key=9c17b2bc400257bfaef5447a41c466b9
+
+Search:
+https://api.themoviedb.org/3/search/movie?api_key=9c17b2bc400257bfaef5447a41c466b9&query={movie_name}

@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erasmus</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+
+  <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+
+
+</head>
+<body>
+  <nav>
+    <div class="navbar">
+      <div class="left-part">
+        <div class="logo">
+          <img src="assets/images/nav-logo.svg" alt="Logo">
+        </div>
+        <ul class="left-menu">
+          <li><a href="#Home">Home</a></li>
+          <li><a href="#About">About Us</a></li>
+          <li><a href="#Category">Partners</a></li>
+        </ul>
+      </div>
+      <div class="right-part">
+        <ul class="right-menu">
+          <li><a href="#">Get Involved</a></li>
+          <li><a href="#">News & Events</a></li>
+          <li><a href="#">Ask Us</a></li>
+          <li><a href="#">Resources</a></li>
+        </ul>
+        <div class="navbar-btn">
+          <button class="btn login-btn btn-primary">Login</button>
+          <button class="btn signin-btn btn-secondary">Sign in</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div class="container-fluid">
+
+    <section class="hero section">
+        <div class="fp-tableCell">
+            <div class="main">
+                <div class="text-container">
+                    <div class="blue-header">
+                        <h1>Changing lives opening minds</h1>
+                    </div>
+                </div>
+                <div class="hero-btns1">
+                    <button class="btn btn-primary">Discover Opportunities</button>
+                    <button class="btn btn-secondary">Learn More</button>
+                  </div>
+                <div class="ideas-scroller">
+                    <ul>
+                        <li>
+                            <div class="idea1 active" onclick="activateIdea(1)"></div>
+                        </li>
+                        <li>
+                            <div class="idea2" onclick="activateIdea(2)"></div>
+                        </li>
+                        <li>
+                            <div class="idea3" onclick="activateIdea(3)"></div>
+                        </li>
+                        <li>
+                            <div class="idea4" onclick="activateIdea(4)"></div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="pictures-text">
+                    <p id="idea1-text">Explore Opportunities for Learning, Teaching, and Collaborating Across Europe</p>
+                    <p id="idea2-text" style="color: rgb(0, 0, 0);">Home decor idea</p>
+                    <p id="idea3-text" style="color: rgb(0, 0, 0);">New look outfit</p>
+                    <p id="idea4-text" style="color: rgb(0, 0, 0);">Green thumb idea</p>
+                </div>
+             
+                <div class="images-container">
+                    <div class="images-carousel  images-carousel1" id="images-carousel1">
+                        <div class="xEW" style="margin-top: 0px;">
+                            <div class="fadeIn-animation  fadeIn-animation1" id="image1">
+                                <img src="carousel1-images/carousel-images/1-copy.png" alt="Image 1" style="object-fit: cover; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/1.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/2.jpg" alt="" style="margin-top: 10px; border-radius: 10px;"> 
+                            </div>
+                         
+                         
+                        </div>
+                        <div class="xEW" style="margin-top: 160px;"> 
+                            <div class="fadeIn-animation fadeIn-animation2" id="image2">
+                                <img src="carousel1-images/carousel-images/2.svg" alt="Image 2" style="object-fit: cover; border-radius: 10px; ">
+                                <img src="carousel1-images/hidden/3.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/4.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+                         
+                           
+                        </div>
+                        <div class="xEW" style="margin-top: 240px;">
+                            <div class="fadeIn-animation fadeIn-animation3" id="image3">
+                                <img src="carousel1-images/carousel-images/3.svg" alt="Image 3" style="object-fit: cover; border-radius: 10px;"> 
+                                <img src="carousel1-images/hidden/5.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/6.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+   
+                           
+                        </div>
+                        <div class="xEW" style="margin-top: 400px;">
+                            <div class="fadeIn-animation fadeIn-animation4" id="image4">
+                                <img src="carousel1-images/carousel-images/4.svg" alt="Image 4" style="object-fit: cover; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/7.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/8.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+                       
+                        </div>
+                        <div class="xEW" style="margin-top: 240px;">
+                            <div class="fadeIn-animation fadeIn-animation5" id="image5">
+                                <img src="carousel1-images/carousel-images/5.svg" alt="Image 5" style="object-fit: cover; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/9.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/10.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+                          
+                        </div>
+                        <div class="xEW" style="margin-top: 160px;">
+                            <div class="fadeIn-animation fadeIn-animation6" id="image6"   >
+                                <img src="carousel1-images/carousel-images/7.svg" alt="Image 6" style="object-fit: cover; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/11.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/12.jpg" alt="" style="margin-top: 10px;border-radius: 10px;">
+                            </div>
+                        
+                        </div>
+                        <div class="xEW" style="margin-top: 0px;">
+                            <div class="fadeIn-animation fadeIn-animation7" id="image7"   >
+                                <img src="carousel1-images/carousel-images/8.svg" alt="Image 7" style="object-fit: cover; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/13.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/14.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+                       
+                           
+                        </div>
+                    </div>
+
+                  <!-- 2nd Carousel (Slideshow 2)-->
+                    <div class="images-carousel images-carousel2">
+                        <div class="xEW" style="margin-top: 0px;">
+                           <div class="fadeIn-animation  fadeIn-animation1" id="image1">
+                                <img src="carousel1-images/images-carousel2/1.png" alt="Image 1" style="object-fit: cover; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/1.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/2.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+                         
+                         
+                        </div>
+                        <div class="xEW" style="margin-top: 160px;"> 
+                             <div class="fadeIn-animation fadeIn-animation2" id="image2">
+                                <img src="carousel1-images/images-carousel2/2.jpg" alt="Image 2" style="object-fit: cover; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/3.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/4.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+                         
+                           
+                        </div>
+                        <div class="xEW" style="margin-top: 240px;">
+                           <div class="fadeIn-animation fadeIn-animation3" id="image3">
+                                <img src="carousel1-images/images-carousel2/3.jpg" alt="Image 3" style="object-fit: cover; border-radius: 10px;"> 
+                                <img src="carousel1-images/hidden/5.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/6.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+   
+                           
+                        </div>
+                        <div class="xEW" style="margin-top: 400px;">
+                            <div class="fadeIn-animation fadeIn-animation4" id="image4">
+                                <img src="carousel1-images/images-carousel2/4.jpg" alt="Image 4" style="object-fit: cover; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/7.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/8.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+                       
+                        </div>
+                        <div class="xEW" style="margin-top: 240px;">
+                             <div class="fadeIn-animation fadeIn-animation5" id="image5">
+                                <img src="carousel1-images/images-carousel2/5.jpg" alt="Image 5" style="object-fit: cover; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/9.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/10.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+                          
+                        </div>
+                        <div class="xEW" style="margin-top: 160px;">
+                             <div class="fadeIn-animation fadeIn-animation6" id="image6">
+                                <img src="carousel1-images/images-carousel2/6.png" alt="Image 6" style="object-fit: cover; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/11.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/12.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+                        
+                        </div>
+                        <div class="xEW" style="margin-top: 0px;">
+                            <div class="fadeIn-animation fadeIn-animation7" id="image7"   >
+                                <img src="carousel1-images/images-carousel2/7.jpg" alt="Image 7" style="object-fit: cover; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/13.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                <img src="carousel1-images/hidden/14.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                            </div>
+                       
+                           
+                        </div>
+                    </div>
+                    <!-- Slideshow 3 -->
+                
+                        <div class="images-carousel images-carousel3">
+                            <div class="xEW" style="margin-top: 0px;">
+                             <div class="fadeIn-animation  fadeIn-animation1" id="image1">
+                                    <img src="carousel1-images/images-carousel2/8.jpg" alt="Image 1" style="object-fit: cover; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/1.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/2.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                </div>
+                             
+                             
+                            </div>
+                            <div class="xEW" style="margin-top: 160px;"> 
+                                <div class="fadeIn-animation fadeIn-animation2" id="image2">
+                                    <img src="carousel1-images/images-carousel2/9.jpg" alt="Image 2" style="object-fit: cover; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/3.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/4.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                </div>
+                             
+                               
+                            </div>
+                            <div class="xEW" style="margin-top: 240px;">
+                                 <div class="fadeIn-animation fadeIn-animation3" id="image3">
+                                    <img src="carousel1-images/images-carousel2/10.jpg" alt="Image 3" style="object-fit: cover; border-radius: 10px;"> 
+                                    <img src="carousel1-images/hidden/5.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/6.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                </div>
+       
+                               
+                            </div>
+                            <div class="xEW" style="margin-top: 400px;">
+                                <div class="fadeIn-animation fadeIn-animation4" id="image4">
+                                    <img src="carousel1-images/images-carousel2/11.jpg" alt="Image 4" style="object-fit: cover; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/7.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/8.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                </div>
+                           
+                            </div>
+                            <div class="xEW" style="margin-top: 240px;">
+                                 <div class="fadeIn-animation fadeIn-animation5" id="image5">
+                                    <img src="carousel1-images/images-carousel2/12.jpg" alt="Image 5" style="object-fit: cover; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/9.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/10.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                </div>
+                              
+                            </div>
+                            <div class="xEW" style="margin-top: 160px;">
+                               <div class="fadeIn-animation fadeIn-animation6" id="image6">
+                                    <img src="carousel1-images/images-carousel2/13.jpg" alt="Image 6" style="object-fit: cover; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/11.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/12.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                </div>
+                            
+                            </div>
+                            <div class="xEW" style="margin-top: 0px;">
+                              <div class="fadeIn-animation fadeIn-animation7" id="image7" >
+                                    <img src="carousel1-images/images-carousel2/14.jpg" alt="Image 7" style="object-fit: cover; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/13.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    <img src="carousel1-images/hidden/14.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                </div>
+                           
+                               
+                            </div>
+                    </div>
+                   
+                    <!-- Slideshow 4 -->
+        
+                      
+                            <div class="images-carousel images-carousel4">
+                                <div class="xEW" style="margin-top: 0px;">
+                                   <div class="fadeIn-animation  fadeIn-animation1" id="image1">
+                                        <img src="carousel1-images/last slideshow/1.jpg" alt="Image 1" style="object-fit: cover; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/1.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/2.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    </div>
+                                 
+                                 
+                                </div>
+                                <div class="xEW" style="margin-top: 160px;"> 
+                                    <div class="fadeIn-animation  fadeIn-animation2" id="image2">
+                                        <img src="carousel1-images/last slideshow/2.jpg" alt="Image 2" style="object-fit: cover; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/3.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/4.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    </div>
+                         
+                                </div>
+                                <div class="xEW" style="margin-top: 240px;">
+                                    <div class="fadeIn-animation  fadeIn-animation3" id="image3">
+                                        <img src="carousel1-images/last slideshow/3.jpg" alt="Image 3" style="object-fit: cover; border-radius: 10px;"> 
+                                        <img src="carousel1-images/hidden/5.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/6.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    </div>
+           
+                                   
+                                </div>
+                                <div class="xEW" style="margin-top: 400px;">
+                                     <div class="fadeIn-animation  fadeIn-animation4" id="image4">
+                                        <img src="carousel1-images/last slideshow/4.jpg" alt="Image 4" style="object-fit: cover; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/7.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/8.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    </div>
+                               
+                                </div>
+                                <div class="xEW" style="margin-top: 240px;">
+                                     <div class="fadeIn-animation  fadeIn-animation5" id="image5">
+                                        <img src="carousel1-images/last slideshow/5.jpg" alt="Image 5" style="object-fit: cover; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/9.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/10.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    </div>
+                                  
+                                </div>
+                                <div class="xEW" style="margin-top: 160px;">
+                                     <div class="fadeIn-animation  fadeIn-animation6" id="image6">
+                                        <img src="carousel1-images/last slideshow/6.jpg" alt="Image 6" style="object-fit: cover; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/11.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/12.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    </div>
+                                
+                                </div>
+                                <div class="xEW" style="margin-top: 0px;">
+                                     <div class="fadeIn-animation fadeIn-animation7" id="image7">
+                                        <img src="carousel1-images/images-carousel2/7.jpg" alt="Image 7" style="object-fit: cover; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/13.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                        <img src="carousel1-images/hidden/14.jpg" alt="" style="margin-top: 10px; border-radius: 10px;">
+                                    </div>
+                            
+                                </div>
+                    </div>
+              
+            </div>
+            <div class="homep-footer">
+                <div class="home-page-footer" style="background: linear-gradient(rgba(255, 255, 255, 0) 0%, rgb(255, 255, 255) 70%); height: 200px; position: relative; z-index: 4;" > 
+                    <div class="page-scroll-down">
+                        <div class="gradient-background">
+                        </div>
+                     <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="#003296" class="bi bi-arrow-down-circle-fill" viewBox="0 0 16 16" onclick="scrollToSection()">
+                         <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293z"/>
+                      </svg>   
+                    </div>
+               </div>
+                 <div class="how-it-works-container" style="background: #003296;height: 70px;width: 100%;">
+                        <div class="how-it-works-text">
+                          <p> Here's how it works <i class="bi bi-chevron-down" onclick="scrollToSection()"></i> </p>
+                         </div>    
+                 </div>
+            </div> 
+   </div>
+   </div>
+    </section>
+     
+      
+
+    <section class="intro section" id="section2">
+         <div class="row">
+            <div class="col-md-5">
+                 <div class="intro-images">
+                     <img src="assets/images/intro/big.svg" alt="" class="big-image">
+                     <img src="assets/images/intro/left.svg" alt="" class="left-image">
+                     <img src="assets/images/intro/right.svg" alt="" class="right-image">
+                 </div>
+            </div>
+            <div class="col-md-7 intro-part1">
+              <div class="intro-description">
+                <div class="intro-header">
+                  <h1>Introduction to Erasmus+</h1>
+                </div>
+                <div class="intro-subheader">
+                  <p> The National Erasmus + Office (NEO) has been operating in Lebanon since 2015. It was preceded by the National Tempus Office during the period from 2003 up to 2014. The Office is implementing in Lebanon the Erasmus+ programme of the European Union for higher education</p>
+                </div>
+              </div>
+            
+            </div>
+         </div>
+    </section>
+
+
+    <section class="opportunities section" id="section3">
+      <div class="row">
+        <div class="col-md-6 opport-part1">
+            <div class="opport-header">
+              <h1>Our Opportunities</h1>
+            </div>
+            <div class="opport-subheader">
+             <p>Explore diverse growth opportunities, including professional development and educational programs, designed to support your success.</p>
+            </div>
+            <div class="opport-btns">
+              <button class="btn btn-primary">Explore</button>
+            </div>
+        </div>
+
+        <div class="col-md-6 opport-img-cont">
+          <img src="assets/images/opportt.svg" alt="">
+        </div>
+      </div>
+    </section>
+
+
+    <section class="funding section" id="section4">
+      <div class="fund-container">
+          <div class="row">
+              <div class="col-md-6">
+                  <img src="assets/images/money.svg" alt="" class="money-img">
+              </div>
+              <div class="col-md-6 carousel-background">
+                  <!-- Carousel -->
+                  <div id="demo" class="carousel slide">
+                      <!-- The slideshow/carousel -->
+                      <div class="carousel-inner">
+                          <div class="carousel-item active" id="funding1-text">
+                              <div class="funding-content">
+                                  <h2>New Funding Opportunities</h2>
+                                  <p>Discover the latest funding opportunities available in 2024. From grants to scholarships, find the financial support you need to advance your projects and goals.</p>
+                              </div>
+                              <div class="funding-btn-cont">
+                                  <button class="btn funding-btn btn-primary">Explore</button>
+                              </div>
+                          </div>
+                          <div class="carousel-item" id="funding2-text">
+                              <div class="funding-content">
+                                  <h2>New Funding Opportunities1</h2>
+                                  <p>Discover the latest funding opportunities available in 2024. From grants to scholarships, find the financial support you need to advance your projects and goals.</p>
+                              </div>
+                              <div class="funding-btn-cont">
+                                  <button class="btn funding-btn btn-primary">Explore</button>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+                  <div class="carousel-scroller1">
+                      <ul>
+                          <li>
+                              <span class="label">Funding Opportunities</span>
+                              <div class="funding1 active" onclick="activateFunding(1)"></div>
+                          </li>
+                          <li>
+                              <span class="label">Upcoming Erasmus+</span>
+                              <div class="funding2" onclick="activateFunding(2)"></div>
+                          </li>
+                      </ul>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+  
+<section class="news section" id="section5">
+  <div class="news-container">
+
+    <div class="row">
+      <div class="col-md-6 news-background">
+        <div class="news-title">
+          <h1>Latest News</h1>
+      </div>
+      <div class="news-subtitle">
+          <p>Stay updated with the latest news and events. Discover what's happening now!</p>
+      </div>
+      <div class="news-explore">
+          <button class="btn btn-secondary">Explore</button>
+      </div>
+      </div>
+      <div class="col-md-6">
+          <div class="slideshowContainer" id="newsSlideshowContainer">
+              <div class="carousel-scroller2">
+                  <ul>
+                      <li><div class="news1 active" onclick="activateNews(1)"></div></li>
+                      <li><div class="news2" onclick="activateNews(2)"></div></li>
+                      <li><div class="news3" onclick="activateNews(3)"></div></li>
+                      <li><div class="news4" onclick="activateNews(4)"></div></li>
+                      <li><div class="news5" onclick="activateNews(5)"></div></li>
+                      <li><div class="news6" onclick="activateNews(6)"></div></li>
+                  </ul>
+              </div>
+              <div class="news-text">
+                  <p id="news1-text">Cairo Medical Graduates Join Government Hospital</p>
+                  <p id="news2-text">Cairo Medical Graduates Join Government Hospital</p>
+                  <p id="news3-text">Cairo Medical Graduates Join Government Hospital</p>
+                  <p id="news4-text">Cairo Medical Graduates Join Government Hospital</p>
+                  <p id="news5-text">Cairo Medical Graduates Join Government Hospital</p>
+                  <p id="news6-text">Cairo Medical Graduates Join Government Hospital</p>
+              </div>
+          </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="alumni section" id="section6">
+           <!-- Section Title -->
+         <div class="row">
+            <div class="col-12 alumni-title">
+                <h2>Erasmus + Alumni</h2>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12 alumni-explore-btn">
+                <button class="btn explore-alum btn-primary">Explore</button>
+            </div>
+        </div>
+          <div class="alumni-container">
+          
+              <div class="row">
+                 <div class="col-md-6">
+                 
+                    <div class="person">
+                        <img src="assets/images/alumni/Khaled.svg" alt="Person's Name" class="rounded-circle person-image">
+                        <div class="person-info">
+                            <h4 class="person-name">Khaled Waled</h4>
+                            <p class="person-description">The website helped me find very useful training programs and significantly developed my professional skills after graduation.</p>
+                        </div>
+                    </div>
+            
+                 </div>
+                 <div class="col-md-6">
+     
+                  <div class="person">
+                    <img src="assets/images/alumni/Nadine.svg" alt="Person's Name" class="rounded-circle person-image">
+                    <div class="person-info">
+                        <h4 class="person-name">Nadine Khaled</h4>
+                        <p class="person-description">Thanks to this website, I received excellent advice on writing resumes and preparing for interviews, which helped me land my first job.</p>
+                    </div>
+                </div>
+                 </div>
+              </div>
+
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="person">
+                    <img src="assets/images/alumni/Amira.svg" alt="Person's Name" class="rounded-circle person-image">
+                    <div class="person-info">
+                        <h4 class="person-name">Amira Ahmed</h4>
+                        <p class="person-description">The site offered me numerous educational and training opportunities, enhancing my skills and increasing my chances in the job market.</p>
+                    </div>
+                </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="person">
+                    <img src="assets/images/alumni/Ahmed.svg" alt="Person's Name" class="rounded-circle person-image">
+                    <div class="person-info">
+                        <h4 class="person-name">Ahmed Maher </h4>
+                        <p class="person-description">Through the site, I connected with career advisors and received valuable tips on setting my professional goals..</p>
+                    </div>
+                </div>
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="person">
+                    <img src="assets/images/alumni/Anas.svg" alt="Person's Name" class="rounded-circle person-image">
+                    <div class="person-info">
+                        <h4 class="person-name">Anas Ashraf</h4>
+                        <p class="person-description">I loved the articles and resources that help build professional character and succeed in the workplace.</p>
+                    </div>
+                </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="person">
+                    <img src="assets/images/alumni/Mohamed.svg" alt="Person's Name" class="rounded-circle person-image">
+                    <div class="person-info">
+                        <h4 class="person-name">Mohamed Magdy</h4>
+                        <p class="person-description">Thanks to the personal support services on the site, I received free consultations that helped me confidently start my own project.</p>
+                    </div>
+                </div>
+                </div>
+            </div>
+    
+          </div>
+    
+    
+
+    </section>
+    <section class="contact section" id="section7">
+      <div class="contact-container">
+              <div class="background-img">
+                 <img src="assets/images/contact.svg" alt="">
+              </div>
+              <div class="contact-slogan">
+                <h1>We’re here for you Get in touch now!</h1>
+                <button class="btn ask-us-btn btn-secondary">Ask us</button>
+              </div>
+              <div class="card-container">
+                <div class="card-title">
+                  <h1> Erasmus+ Egypt</h1>
+                </div>
+                <div class="card-subtitle">
+                  <p>With us you can, Changing lives opening minds </p>
+                </div>
+                <div class="newsletter-title">
+                 <h2> NewsLetter</h2>
+
+                </div>
+                <div class="newsletter-subtitle">
+                  <p>Latest job market news and career tips for students and graduates.</p>
+                  <input type="email" class="form-control" placeholder="Email">
+                </div>
+                <div class="subscribe-btn-cont">
+                  <button class="btn subscribe-btn btn-primary"> Subscribe</button>
+                </div>
+                <div class="extra-contact">
+                  <div class="row contact-us">
+                    <div class="col-md-6">
+                      <div class="contact-item">
+                        <img src="assets/images/contact-icons/tel.svg" alt="Tel Icon" class="contact-icon">
+                        <div class="contact-info">
+                          <h4>Tel</h4>
+                          <p>310-437-2766</p>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="contact-item">
+                        <img src="assets/images/contact-icons/mail.svg" alt="Mail Icon" class="contact-icon">
+                        <div class="contact-info">
+                          <h4>Mail</h4>
+                          <p>Erasmus.Egy@gmail.com</p>
+                        </div>
+                    </div>
+                    
+
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="contact-item">
+                      <img src="assets/images/contact-icons/address.svg" alt="Address Icon" class="contact-icon">
+                      <div class="contact-info">
+                        <h4>Address</h4>
+                        <p>5th settlement, New Cairo, Egypt</p>
+                      </div>
+                  </div>  
+                  </div>
+                  <div class="col-md-6">
+                    <div class="contact-item">
+                      <img src="assets/images/contact-icons/fax.svg" alt="Fax Icon" class="contact-icon">
+                      <div class="contact-info">
+                        <h4>Fax</h4>
+                        <p>+1-000-0000</p>
+                      </div>
+                  </div>
+                  </div>
+                </div>
+               </div>
+          <div class="grey-rectangle">
+            <p>© 2024-2025, All Rights Reserved</p>
+          </div>
+        </div>  
+      </section>
+ 
+
+  </div>
+ 
+
+  <script src="assets/js/main.js"></script>
+  <script>
+
+let currentIdea = 1;
+const totalIdeas = 4;
+let slideshowInterval;
+let transitionTimeout;
+
+function activateIdea(ideaNumber) {
+    currentIdea = ideaNumber;
+
+    document.querySelectorAll('.ideas-scroller div').forEach(dot => {
+        dot.classList.remove('active');
+    });
+
+    document.querySelector('.idea' + ideaNumber).classList.add('active');
+
+    document.querySelectorAll('.pictures-text p').forEach(p => {
+        p.classList.remove('active');
+    });
+
+    document.getElementById('idea' + ideaNumber + '-text').classList.add('active');
+
+    document.querySelectorAll('.images-carousel').forEach(carousel => {
+        carousel.style.display = 'none';
+    });
+
+    const currentCarousel = document.querySelector('.images-carousel' + ideaNumber);
+    currentCarousel.style.display = 'flex';
+
+    resetSlideshow(); 
+   
+}
+
+function nextIdea() {
+    currentIdea = (currentIdea % totalIdeas) + 1;
+    activateIdea(currentIdea);
+}
+
+function resetSlideshow() {
+    clearInterval(slideshowInterval);
+    slideshowInterval = setInterval(nextIdea, 6000);
+}
+
+
+activateIdea(currentIdea);
+slideshowInterval = setInterval(nextIdea, 6000);
+
+document.querySelectorAll('.ideas-scroller div').forEach(dot => {
+    dot.addEventListener('click', (event) => {
+        const ideaNumber = parseInt(event.target.className.match(/\d+/)[0]);
+        activateIdea(ideaNumber);
+    });
+});
+
+
+//Carousel 2 (Funding)
+document.addEventListener('DOMContentLoaded', () => {
+    let currentFunding = 1;
+    const totalFunding = 2;
+    let slideshowInterval1;
+
+    function activateFunding(fundingNumber) {
+        currentFunding = fundingNumber;
+
+        
+        document.querySelectorAll('.carousel-scroller1 div').forEach(dot => {
+            dot.classList.remove('active');
+        });
+        document.querySelector('.funding' + fundingNumber).classList.add('active');
+
+        
+        document.querySelectorAll('.carousel-item').forEach(item => {
+            item.classList.remove('active');
+        });
+        document.getElementById('funding' + fundingNumber + '-text').classList.add('active');
+
+        resetSlideshow();
+    }
+
+    function nextFunding() {
+        currentFunding = (currentFunding % totalFunding) + 1;
+        activateFunding(currentFunding);
+    }
+
+    function resetSlideshow() {
+        clearInterval(slideshowInterval1);
+        slideshowInterval1 = setInterval(nextFunding, 5000);
+    }
+
+
+    activateFunding(currentFunding);
+    slideshowInterval1 = setInterval(nextFunding, 5000);
+
+    document.querySelectorAll('.carousel-scroller1 div').forEach(dot => {
+        dot.addEventListener('click', (event) => {
+            const fundingNumber = parseInt(event.target.className.match(/\d+/)[0]);
+            activateFunding(fundingNumber);
+        });
+    });
+});
+
+//Carousel 3
+document.addEventListener('DOMContentLoaded', () => {
+    let currentNews = 1;
+    const totalNews = 6;
+    let slideshowInterval1;
+    const slideshowContainer = document.getElementById('newsSlideshowContainer');
+    
+    if (!slideshowContainer) {
+        console.error('Slideshow container not found');
+        return;
+    }
+
+    const backgrounds = [
+        'url(assets/images/graduate.svg)',
+        'url(assets/images/graduate.svg)',
+        'url(assets/images/graduate.svg)',
+        'url(assets/images/graduate.svg)',
+        'url(assets/images/graduate.svg)',
+        'url(assets/images/graduate.svg)'
+    ];
+
+    function activateNews(newsNumber) {
+        currentNews = newsNumber;
+
+        // Activate the correct dot
+        document.querySelectorAll('.carousel-scroller2 div').forEach(dot => {
+            dot.classList.remove('active');
+        });
+        document.querySelector('.news' + newsNumber)?.classList.add('active');
+
+        // Activate the correct news text
+        document.querySelectorAll('.news-text p').forEach(paragraph => {
+            paragraph.classList.remove('active');
+        });
+        document.getElementById('news' + newsNumber + '-text')?.classList.add('active');
+
+        // Set the correct background
+        if (slideshowContainer && backgrounds[newsNumber - 1]) {
+            slideshowContainer.style.backgroundImage = backgrounds[newsNumber - 1];
+        } else {
+            console.error('Slideshow container or background not found');
+            slideshowContainer.style.backgroundImage = ''; // Ensure no background is set
+        }
+
+        resetSlideshow();
+    }
+
+    function nextNews() {
+        currentNews = (currentNews % totalNews) + 1;
+        activateNews(currentNews);
+    }
+
+    function resetSlideshow() {
+        clearInterval(slideshowInterval1);
+        slideshowInterval1 = setInterval(nextNews, 10000);
+    }
+
+    activateNews(currentNews);
+    slideshowInterval1 = setInterval(nextNews, 10000);
+
+    document.querySelectorAll('.carousel-scroller2 div').forEach(dot => {
+        dot.addEventListener('click', (event) => {
+            const newsNumber = parseInt(event.target.className.match(/\d+/)[0]);
+            activateNews(newsNumber);
+        });
+    });
+
+});
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+.Footer{
+    padding-top: 3%;
+    padding-left: 8%;
+    
+}
+.footerLogo{
+    width: 150px;
+    height: 100px;
+}
+.contactInfo,
+.LocationInfo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footerItem{
+    color: white;
+    font-family: 'Montserrat-Regular';
+}
+.footerTitle{
+    color: white;
+    font-family: 'Montserrat-Bold';
+}
+.icon{
+    color: white;
+    margin-right: 5px;
+}
+.instagram{
+    color: white;
+    font-family: 'Montserrat-Bold';
+}
+
+.instaIcon{
+    color: white;
+    width: 25px;
+    height: 25px;
+    margin-left: 30%;
+}

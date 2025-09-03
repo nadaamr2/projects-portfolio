@@ -1,0 +1,16 @@
+.successContent{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  padding: 7% 25%;
+}
+.successContent h6{
+  font-size: 40px;
+}
+.successContent p{
+  font-size: 24px;
+  text-align: center;
+margin-top: 2rem;
+}

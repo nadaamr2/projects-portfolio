@@ -1,0 +1,47 @@
+.title{
+    color: white;
+    padding-top: 10%;
+    padding-left: 19%;
+    font-size: 42px;
+    padding-bottom: 9%;
+    font-family: 'Montserrat-Regular';   
+}
+.titleBold{
+    color: white;
+   
+    font-family: 'Montserrat-Bold';   
+}
+.learnButton{
+    background-color: #f7463c;
+    border: none;
+    border-radius:5px;
+    color: white;
+    padding:15px;
+    font-weight: bold;
+    font-family: 'Montserrat-Regular';   
+}
+
+.buttonContainer a{
+    text-decoration: none;
+}
+.buttonContainer a:hover{
+    color: white;
+    text-decoration: none;
+}
+.buttonContainer{
+    padding-left: 19%;
+    margin-top: 3%;
+    padding-bottom: 10%;
+}
+.homeImage{
+    width: 400px;
+    height: 300px;
+    
+}
+.imageContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10% ;
+  
+  }
